@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 268" width="480" height="268">
+<path d="M38 91H442" stroke="#226759" stroke-width="12" stroke-linecap="round"/>
+ <path d="M68 87v-29" stroke="#226759" stroke-width="4"/><circle cx="68" cy="57" r="9" fill="#b55c28"/>
+<path d="M136.8 87v-29" stroke="#226759" stroke-width="4"/><circle cx="136.8" cy="57" r="9" fill="#b55c28"/>
+<path d="M205.6 87v-29" stroke="#226759" stroke-width="4"/><circle cx="205.6" cy="57" r="9" fill="#b55c28"/>
+<path d="M274.4 87v-29" stroke="#226759" stroke-width="4"/><circle cx="274.4" cy="57" r="9" fill="#b55c28"/>
+<path d="M343.2 87v-29" stroke="#226759" stroke-width="4"/><circle cx="343.2" cy="57" r="9" fill="#b55c28"/>
+<path d="M412 87v-29" stroke="#226759" stroke-width="4"/><circle cx="412" cy="57" r="9" fill="#b55c28"/>
+ <text x="240" y="125" text-anchor="middle" fill="#384e4b" font-family="Georgia,serif" font-size="19" >Evenly spaced sites</text>
+<path d="M38 206H442" stroke="#226759" stroke-width="12" stroke-linecap="round"/>
+ <path d="M68 202v-29" stroke="#226759" stroke-width="4"/><circle cx="68" cy="172" r="9" fill="#b55c28"/>
+<path d="M97 202v-29" stroke="#226759" stroke-width="4"/><circle cx="97" cy="172" r="9" fill="#b55c28"/>
+<path d="M225.5 202v-29" stroke="#226759" stroke-width="4"/><circle cx="225.5" cy="172" r="9" fill="#b55c28"/>
+<path d="M254.5 202v-29" stroke="#226759" stroke-width="4"/><circle cx="254.5" cy="172" r="9" fill="#b55c28"/>
+<path d="M383 202v-29" stroke="#226759" stroke-width="4"/><circle cx="383" cy="172" r="9" fill="#b55c28"/>
+<path d="M412 202v-29" stroke="#226759" stroke-width="4"/><circle cx="412" cy="172" r="9" fill="#b55c28"/>
+ <text x="240" y="240" text-anchor="middle" fill="#384e4b" font-family="Georgia,serif" font-size="19" >Paired sites</text>
+</svg>
